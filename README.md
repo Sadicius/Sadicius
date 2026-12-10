@@ -1,9 +1,9 @@
 <div align="center">
   <!-- Header animado -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:16213e&height=200&section=header&text=R.GarciaLouzao&fontSize=60&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Developer%20|%20Architect%20|%20Designer&descAlignY=55&descSize=12"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,75:16213e&height=150&section=header&text=R.GarciaLouzao&fontSize=72&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Developer%20|%20Architect%20|%20Designer&descAlignY=55&descSize=16"/>
   <!-- Typing SVG -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=300&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=300&lines=RedM+%26+RSG+Framework+Developer;3D+Artist+%26+Architect;UI%2FUX+Designer;Open+Source+Contributor" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=400&lines=RedM+%26+RSG+Framework+Developer;3D+Artist+%26+Architect;UI%2FUX+Designer;Open+Source+Contributor" alt="Typing SVG" />
   </a>
   
   <!-- Social badges -->
@@ -12,13 +12,11 @@
 ---
  
 ## 💬 Ask Me About
-  <div align="center">
   👨‍💻 Code, Libraries & Databases
   🎨 Design, CAD & Game Engines
   🛠️ DevOps, Tools & Workspace
-  </div>
+  
 <div align="center">
-
   <!-- Comunnity badges -->
  <table>
    <tr>
@@ -33,7 +31,4 @@
       </a>
    </tr>
  </table>
-
 </div>
-
- 
