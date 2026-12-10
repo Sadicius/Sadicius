@@ -12,6 +12,11 @@
 ---
  
 ## 💬 Ask Me About
+  <div align="center">
+  👨‍💻 Code, Libraries & Databases
+  🎨 Design, CAD & Game Engines
+  🛠️ DevOps, Tools & Workspace
+  </div>
 
 - **RedM Development**: Custom resources
 - **Game Assets**: 3D models, maps, UI/UX
@@ -34,11 +39,6 @@
       </a>
    </tr>
  </table>
-  <div align="center">
-  👨‍💻 Code, Libraries & Databases
-  🎨 Design, CAD & Game Engines
-  🛠️ DevOps, Tools & Workspace
-  </div>
 
 </div>
 
