@@ -22,8 +22,8 @@
  
 ## 💬 Ask Me About
 
-- **RedM Development**: RSG Framework, HDRP, custom resources
-- **Game Assets**: 3D models, maps, UI/UX for RedM/FiveM
+- **RedM Development**: Custom resources
+- **Game Assets**: 3D models, maps, UI/UX
 - **Architecture**: Professional architectural design & visualization
 - **Design Tools**: Photoshop, Illustrator, Blender, AutoCAD 
 
@@ -34,9 +34,6 @@
    <tr>
       <a href="https://discord.gg/Vh3ufED3Hj">
         <img src="https://img.shields.io/badge/🎮_Cazadores_de_Dados_RP-Spanish_Community-5865F2?style=for-the-badge" alt="CDD"/>
-      </a>
-      <a href="https://discord.gg/eW3ADkf4Af">
-        <img src="https://img.shields.io/badge/⚙️_RSG_Framework-English_Community-5865F2?style=for-the-badge" alt="RSG"/>
       </a>
       <a href="https://www.houzz.es/profesionales/arquitectos/g-larq-arquitectura-y-diseno-pfvwes-pf~1956791369">
         <img src="https://img.shields.io/badge/🏛️_G--LARQ-Architecture_&_Design-1a1a2e?style=for-the-badge" alt="Architecture"/>
