@@ -35,9 +35,9 @@
    </tr>
  </table>
   <div align="center">
-  ### 👨‍💻 Code, Libraries & Databases
-  ### 🎨 Design, CAD & Game Engines
-  ### 🛠️ DevOps, Tools & Workspace
+  👨‍💻 Code, Libraries & Databases
+  🎨 Design, CAD & Game Engines
+  🛠️ DevOps, Tools & Workspace
   </div>
 
 </div>
