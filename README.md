@@ -24,10 +24,10 @@
  <table>
    <tr>
       <a href="https://discord.gg/Vh3ufED3Hj">
-        <img src="https://img.shields.io/badge/🎮_Cazadores_de_Dados_RP-Spanish_Community-5865F2?style=for-the-badge" alt="CDD"/>
+        <img src="https://img.shields.io/badge/Cazadores_de_Dados_RP-Spanish_Community-5865F2?style=for-the-badge" alt="CDD"/>
       </a>
       <a href="https://www.houzz.es/profesionales/arquitectos/g-larq-arquitectura-y-diseno-pfvwes-pf~1956791369">
-        <img src="https://img.shields.io/badge/🏛️_G--LARQ-Architecture_&_Design-1a1a2e?style=for-the-badge" alt="Architecture"/>
+        <img src="https://img.shields.io/badge/G--LARQ-Architecture_&_Design-1a1a2e?style=for-the-badge" alt="Architecture"/>
       </a>
       <a>
         <img src="https://komarev.com/ghpvc/?username=Sadicius&color=6C63FF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
