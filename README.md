@@ -8,9 +8,6 @@
   <!-- Social badges -->
 </div>
 
----
- 
-## 💬 Ask Me About
 <div align="center">  
   <!-- Typing SVG -->
   <a href="https://git.io/typing-svg">
