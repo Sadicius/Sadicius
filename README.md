@@ -7,9 +7,6 @@
   </a>
   
   <!-- Social badges -->
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=Sadicius&color=6C63FF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
-  </p>
 </div>
 
 ---
@@ -32,6 +29,9 @@
       <a href="https://www.houzz.es/profesionales/arquitectos/g-larq-arquitectura-y-diseno-pfvwes-pf~1956791369">
         <img src="https://img.shields.io/badge/🏛️_G--LARQ-Architecture_&_Design-1a1a2e?style=for-the-badge" alt="Architecture"/>
       </a>
+      <p>
+        <img src="https://komarev.com/ghpvc/?username=Sadicius&color=6C63FF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
+      </p>
    </tr>
  </table>
   <div align="center">
