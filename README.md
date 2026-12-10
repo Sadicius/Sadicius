@@ -16,12 +16,6 @@
   👨‍💻 Code, Libraries & Databases
   🎨 Design, CAD & Game Engines
   🛠️ DevOps, Tools & Workspace
-
-- **RedM Development**: Custom resources
-- **Game Assets**: 3D models, maps, UI/UX
-- **Architecture**: Professional architectural design & visualization
-- **Design Tools**: Photoshop, Illustrator, Blender, AutoCAD 
-
   </div>
 <div align="center">
 
