@@ -34,25 +34,12 @@
       </a>
    </tr>
  </table>
+  <div align="center">
+  ### 👨‍💻 Code, Libraries & Databases
+  ### 🎨 Design, CAD & Game Engines
+  ### 🛠️ DevOps, Tools & Workspace
+  </div>
 
 </div>
 
-## 💻 Tech Stack
-
-<div align="center">
-
-### 👨‍💻 Code, Libraries & Databases
-<img src="https://skillicons.dev/icons?i=py,js,ts,react,vue,threejs,fastapi,nodejs,html,css,lua,aiscript,mysql,bash&perline=8&theme=dark" />
-
-<br />
-
-### 🎨 Design, CAD & Game Engines
-<img src="https://skillicons.dev/icons?i=autocad,sketchup,blender,godot,figma,ps,ai,svg&perline=8&theme=dark" />
-
-<br />
-
-### 🛠️ DevOps, Tools & Workspace
-<img src="https://skillicons.dev/icons?i=vscode,github,docker,vercel,notion,md,discord,gmail&perline=8&theme=dark" />
-
-</div>
  
