@@ -8,12 +8,6 @@
   
   <!-- Social badges -->
   <p>
-    <a href="https://linktr.ee/sadicius">
-      <img src="https://img.shields.io/badge/Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree"/>
-    </a>
-    <a href="https://cazadores-de-dados-rp.tebex.io/">
-      <img src="https://img.shields.io/badge/Tebex-Store-orange?style=for-the-badge" alt="Tebex"/>
-    </a>
     <img src="https://komarev.com/ghpvc/?username=Sadicius&color=6C63FF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
   </p>
 </div>
